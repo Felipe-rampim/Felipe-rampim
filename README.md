@@ -1,40 +1,36 @@
-## Olá! Eu sou o Felipe Rampim <img src="https://github.com/sciencepal/sciencepal/blob/master/assets/Hi.gif" width="29px">
+<div align="center">
+  <img src="assets/header.svg" width="100%" alt="Felipe Rampim, desenvolvedor de software" />
+</div>
 
-*`Desenvolvedor Back-End `*
+<img src="assets/about.svg" width="100%" alt="Sobre mim" />
 
-- 🎓 Atualmente sou estudante de *Bacharelado em Engenharia de Software*
-- 💻 Desenvolvedor Back-End | Disponível para vagas de emprego
-- ✉️ E-mail pessoal: Felipe_alves_rampim@hotmail.com   
+<img src="assets/stack.svg" width="100%" alt="Tecnologias" />
 
-
-🤖 Linguagens e Tecnologias
-
-<img align="left" alt="Python" title="Python" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />  <img align="left" alt="PostgreSQL" title="PostgreSQL" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" /> <img align="left" alt="HTML" title="HTML" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" /> <img align="left" alt="CSS" title="CSS" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" /> <img align="left" alt="Git" title="Git" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" /> <img align="left" alt="GitHub" title="GitHub" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" /> <br clear="all"> <br>
-
-📚 Estudando e praticando agora
-
-<img align="left" alt="FastAPI" title="FastAPI" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" /> <img align="left" alt="Docker" title="Docker" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" /> <img align="left" alt="Pytest" title="Pytest" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" /> <br clear="all"> <br>
-
-APIs REST, testes automatizados com pytest e containers com Docker.
----
-### 🌐 Redes Sociais
-<div align="left"> 
-  <a href="https://www.instagram.com/felipe_rampim/" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white">
-  </a>
-  <a href="https://www.linkedin.com/in/felipe-rampim-694195390/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a> 
-  <a href="mailto:Felipe_alves_rampim@hotmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-</div> 
-
-
+<!-- TROQUE SEU_USUARIO pelo seu usuário do GitHub nas 3 imagens abaixo -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mari4souza/mari4souza/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mari4souza/mari4souza/output/github-contribution-grid-snake-dark.svg">
-    <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/mari4souza/mari4souza/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&hide_border=true&bg_color=00000000&title_color=58a6ff&icon_color=58a6ff&text_color=e6edf3&ring_color=58a6ff">
+    <img alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&hide_border=true&bg_color=00000000&title_color=0969da&icon_color=0969da&text_color=1f2328&ring_color=0969da">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=e6edf3">
+    <img alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true&bg_color=00000000&title_color=0969da&text_color=1f2328">
+  </picture>
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=SEU_USUARIO&hide_border=true&background=00000000&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&currStreakNum=e6edf3&sideNums=e6edf3&sideLabels=e6edf3&dates=8b949e">
+    <img alt="Sequência de contribuições" src="https://streak-stats.demolab.com?user=SEU_USUARIO&hide_border=true&background=00000000&ring=0969da&fire=0969da&currStreakLabel=0969da&currStreakNum=1f2328&sideNums=1f2328&sideLabels=1f2328&dates=656d76">
   </picture>
 </div>
+
+<br />
+
+<div align="center">
+  <a href="https://www.instagram.com/felipe_rampim/" target="_blank"><img src="https://img.shields.io/badge/Instagram-58a6ff?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.linkedin.com/in/felipe-rampim-694195390/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-2f81f7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:Felipe_alves_rampim@hotmail.com"><img src="https://img.shields.io/badge/E--mail-1f4f9c?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="E-mail" /></a>
+</div>
+
+<br />
+
+<img src="assets/footer.svg" width="100%" alt="git push origin main" />
