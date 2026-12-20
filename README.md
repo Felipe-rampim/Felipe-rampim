@@ -15,12 +15,39 @@
 
 ---
 
-##  Tecnologias e ferramentas
+<h2 align="center"> Tecnologias e ferramentas</h2>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,postgres,html,css,git,fastapi,docker" alt="Python, PostgreSQL, HTML5, CSS3, Git, FastAPI e Docker" />
-  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=python" width="45"/><br>Python
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=postgres" width="45"/><br>PostgreSQL
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=html" width="45"/><br>HTML5
+    </td>
+    <td align="center" width="110">
+      <img src="https://skillicons.dev/icons?i=css" width="45"/><br>CSS3
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=git" width="45"/><br>Git
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=fastapi" width="45"/><br>FastAPI
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=docker" width="45"/><br>Docker
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"/><br>Pytest
+    </td>
+  </tr>
+</table>
+
 
 ---
 
