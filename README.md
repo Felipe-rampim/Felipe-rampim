@@ -1,36 +1,91 @@
-<div align="center">
-  <img src="assets/header.svg" width="100%" alt="Felipe Rampim, desenvolvedor de software" />
-</div>
+# 👨‍💻 Felipe Rampim
 
-<img src="assets/about.svg" width="100%" alt="Sobre mim" />
+### Estudante de Engenharia de Software | Desenvolvedor em constante evolução 🚀
 
-<img src="assets/stack.svg" width="100%" alt="Tecnologias" />
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Bem-vindo+ao+meu+GitHub!;Estudante+de+Engenharia+de+Software;Sempre+aprendendo+e+criando+novos+projetos." alt="Typing SVG" />
+</p>
 
-<!-- TROQUE SEU_USUARIO pelo seu usuário do GitHub nas 3 imagens abaixo -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&hide_border=true&bg_color=00000000&title_color=58a6ff&icon_color=58a6ff&text_color=e6edf3&ring_color=58a6ff">
-    <img alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&hide_border=true&bg_color=00000000&title_color=0969da&icon_color=0969da&text_color=1f2328&ring_color=0969da">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=e6edf3">
-    <img alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true&bg_color=00000000&title_color=0969da&text_color=1f2328">
-  </picture>
-  <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=SEU_USUARIO&hide_border=true&background=00000000&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&currStreakNum=e6edf3&sideNums=e6edf3&sideLabels=e6edf3&dates=8b949e">
-    <img alt="Sequência de contribuições" src="https://streak-stats.demolab.com?user=SEU_USUARIO&hide_border=true&background=00000000&ring=0969da&fire=0969da&currStreakLabel=0969da&currStreakNum=1f2328&sideNums=1f2328&sideLabels=1f2328&dates=656d76">
-  </picture>
-</div>
+---
 
-<br />
+## 👨‍🎓 Sobre mim
 
-<div align="center">
-  <a href="https://www.instagram.com/felipe_rampim/" target="_blank"><img src="https://img.shields.io/badge/Instagram-58a6ff?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://www.linkedin.com/in/felipe-rampim-694195390/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-2f81f7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:Felipe_alves_rampim@hotmail.com"><img src="https://img.shields.io/badge/E--mail-1f4f9c?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="E-mail" /></a>
-</div>
+- 🎓 Estudante de Bacharelado em Engenharia de Software na Uningá.
+- 💻 Interessado em desenvolvimento de software e tecnologia.
+- 🚀 Desenvolvendo projetos para transformar conhecimento em prática.
+- 📚 Sempre aprendendo novas ferramentas e tecnologias.
+- 🤝 Aberto a oportunidades de aprendizado e crescimento profissional.
 
-<br />
+---
 
-<img src="assets/footer.svg" width="100%" alt="git push origin main" />
+## 🛠️ Tecnologias e ferramentas
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,postgres,html,css,git,fastapi,docker" alt="Python, PostgreSQL, HTML5, CSS3, Git, FastAPI e Docker" />
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" height="48" alt="Pytest" />
+</p>
+
+---
+
+## 🚀 Projetos em destaque
+
+### 📦 Sistema de Estoque Pro
+
+Sistema desktop de gerenciamento de estoque desenvolvido em Python, utilizando Tkinter e integração com MySQL.
+
+- Cadastro, edição e exclusão de produtos.
+- Controle de quantidade disponível em estoque.
+- Gerenciamento e associação de categorias.
+- Alertas visuais para produtos com baixo estoque.
+
+🔗 [Acessar projeto](https://github.com/morluto/rea)
+
+---
+
+## 👾 Meu GitHub em modo Space Shooter
+
+Transformando meu gráfico de contribuições em um jogo espacial! 🚀
+
+<p align="center">
+  <img src="./game.gif" alt="Meu gráfico de contribuições do GitHub transformado em Space Shooter" width="100%" />
+</p>
+
+Animação gerada automaticamente com GitHub Actions pelo projeto [gh-space-shooter](https://github.com/czl9707/gh-space-shooter).
+
+---
+
+## 📊 Estatísticas do GitHub
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=morluto&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=morluto&layout=compact&langs_count=8&theme=tokyonight" alt="Linguagens mais utilizadas" />
+</p>
+
+---
+
+## 🌐 Vamos nos conectar?
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/felipe-rampim-694195390/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/felipe_rampim/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="mailto:Felipe_alves_rampim@hotmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/morluto">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=morluto&color=blue&style=flat-square&label=Visualizações+do+perfil" alt="Visualizações do perfil" />
+</p>
+
+<p align="center">
+  <b>💡 Transformando conhecimento em projetos, uma linha de código por vez.</b>
+</p>
