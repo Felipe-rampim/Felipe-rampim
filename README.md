@@ -27,23 +27,18 @@
 
 ---
 
-## 👾 Meu GitHub no modo Space Shooter
-
-Transformando meu gráfico de contribuições em um jogo espacial! 🚀
-
-<p align="center">
-  <img src="game.gif" alt="Meu gráfico de contribuições transformado em Space Shooter" width="100%" />
-</p>
-
-Animação gerada e atualizada automaticamente todos os dias pelo [gh-space-shooter](https://github.com/czl9707/gh-space-shooter).
-
----
-
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=Felipe-rampim&show_icons=true&theme=tokyonight&include_all_commits=true" alt="Estatísticas do GitHub" />
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Felipe-rampim&layout=compact&langs_count=8&theme=tokyonight" alt="Linguagens mais utilizadas" />
+</p>
+
+---
+
+
+<p align="center">
+  <img src="game.gif" alt="Meu gráfico de contribuições transformado em Space Shooter" width="100%" />
 </p>
 
 ---
@@ -71,6 +66,3 @@ Animação gerada e atualizada automaticamente todos os dias pelo [gh-space-shoo
   <img src="https://komarev.com/ghpvc/?username=Felipe-rampim&color=blue&style=flat-square&label=Visualizações+do+perfil" alt="Visualizações do perfil" />
 </p>
 
-<p align="center">
-  <b>💡 Transformando ideias em código e conhecimento em soluções.</b>
-</p>
