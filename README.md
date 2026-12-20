@@ -27,6 +27,18 @@
 
 ---
 
+## 👾 Meu GitHub no modo Space Shooter
+
+Transformando meu gráfico de contribuições em um jogo espacial! 🚀
+
+<p align="center">
+  <img src="game.gif" alt="Meu gráfico de contribuições transformado em Space Shooter" width="100%" />
+</p>
+
+Animação gerada e atualizada automaticamente todos os dias pelo [gh-space-shooter](https://github.com/czl9707/gh-space-shooter).
+
+---
+
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
