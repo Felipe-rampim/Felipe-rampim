@@ -1,24 +1,21 @@
-# 👨‍💻 Felipe Rampim
+# Felipe Rampim
 
 ### Desenvolvedor de Software | Estudante de Engenharia de Software 🚀
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Bem-vindo+ao+meu+GitHub!;Desenvolvedor+de+Software;Construindo+projetos+e+evoluindo+sempre." alt="Apresentação animada" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1500&color=36BCF7&center=true&vCenter=true&width=600&lines=Engenheiro+de+Software" alt="Engenheiro de Software" />
 </p>
 
----
+## Sobre mim
 
-## 👨‍💻 Sobre mim
-
-- 🎓 Estudante de Bacharelado em Engenharia de Software na Uningá.
+- 🎓 Estudante de Bacharelado em Engenharia de Software.
 - 💻 Desenvolvedor interessado em criar soluções e aplicações.
-- 🚀 Aprimorando minhas habilidades por meio de projetos práticos.
-- 📚 Sempre aprendendo novas tecnologias e boas práticas.
+- 💼 Aberto a oportunidades de estágio e vagas na área.
 - 🤝 Aberto a oportunidades de desenvolvimento e colaboração.
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+##  Tecnologias e ferramentas
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,postgres,html,css,git,fastapi,docker" alt="Python, PostgreSQL, HTML5, CSS3, Git, FastAPI e Docker" />
@@ -27,10 +24,11 @@
 
 ---
 
-## 📊 Estatísticas do GitHub
+##  Estatísticas do GitHub
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=Felipe-rampim&show_icons=true&theme=tokyonight&include_all_commits=true" alt="Estatísticas do GitHub" />
+  
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Felipe-rampim&layout=compact&langs_count=8&theme=tokyonight" alt="Linguagens mais utilizadas" />
 </p>
 
