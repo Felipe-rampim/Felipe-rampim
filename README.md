@@ -1,6 +1,6 @@
 # Felipe Rampim
 
-### Desenvolvedor de Software | Estudante de Engenharia de Software 🚀
+### Desenvolvedor de Software | Estudante de Engenharia de Software 
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1500&color=36BCF7&center=true&vCenter=true&width=600&lines=Engenheiro+de+Software" alt="Engenheiro de Software" />
